@@ -1,0 +1,168 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>TARFI AI — Your Personal Assistant</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+
+            <div class="logo">
+                <span class="logo-icon">✦</span>
+                TARFI
+            </div>
+
+            <button class="new-chat" id="newChat">
+                + New Conversation
+            </button>
+
+            <div class="sidebar-section">
+                <p class="sidebar-label">YOUR WORKSPACE</p>
+
+                <button class="side-link active">◈ AI Chat</button>
+                <button class="side-link">◉ Study Assistant</button>
+                <button class="side-link">✎ Writing Assistant</button>
+                <button class="side-link">⌘ File Analysis</button>
+                <button class="side-link">◎ Voice Assistant</button>
+            </div>
+
+            <div class="sidebar-bottom">
+                <button class="side-link">⚙ Settings</button>
+
+                <div class="profile">
+                    <div class="avatar">N</div>
+                    <div>
+                        <strong>TARFI AI</strong>
+                        <small>Personal Assistant</small>
+                    </div>
+                </div>
+            </div>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div class="mobile-logo">✦ TARFI</div>
+                <span class="model-name">TARFI AI <span>✦</span></span>
+                <button class="top-button">New Experience ↗</button>
+            </header>
+
+
+            <!-- CHAT AREA -->
+            <section class="chat-area" id="chatArea">
+
+                <div class="welcome-screen" id="welcomeScreen">
+
+                    <div class="glow-icon">✦</div>
+
+                    <p class="welcome-label">
+                        YOUR PERSONAL INTELLIGENCE
+                    </p>
+
+                    <h1>
+                        What can I help<br>
+                        you <span>discover?</span>
+                    </h1>
+
+                    <p class="welcome-description">
+                        Think freely. Ask anything.
+                        Let's make something extraordinary.
+                    </p>
+
+                    <div class="suggestions">
+
+                        <button class="suggestion"
+                            data-prompt="Explain artificial intelligence to me.">
+                            <span>◈</span>
+                            <strong>Explore AI</strong>
+                            <small>Understand new ideas</small>
+                        </button>
+
+                        <button class="suggestion"
+                            data-prompt="Help me create a study plan.">
+                            <span>✎</span>
+                            <strong>Study smarter</strong>
+                            <small>Learn something new</small>
+                        </button>
+
+                        <button class="suggestion"
+                            data-prompt="Help me write a professional email.">
+                            <span>✧</span>
+                            <strong>Create something</strong>
+                            <small>Write and brainstorm</small>
+                        </button>
+
+                        <button class="suggestion"
+                            data-prompt="Give me an interesting technology fact.">
+                            <span>⌘</span>
+                            <strong>Discover</strong>
+                            <small>Explore possibilities</small>
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <div class="messages" id="messages"></div>
+
+            </section>
+
+
+            <!-- INPUT AREA -->
+            <footer class="input-section">
+
+                <div class="input-box">
+
+                    <textarea
+                        id="userInput"
+                        placeholder="Ask TARFI anything..."
+                        rows="1"
+                    ></textarea>
+
+                    <div class="input-actions">
+
+                        <button class="tool-button" title="Attach file">
+                            ＋
+                        </button>
+
+                        <div class="right-actions">
+                            <button class="tool-button" title="Voice">
+                                ◉
+                            </button>
+
+                            <button class="send-button" id="sendButton">
+                                ↑
+                            </button>
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <p class="disclaimer">
+                    TARFI AI can make mistakes. Verify important information.
+                </p>
+
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+</html>
