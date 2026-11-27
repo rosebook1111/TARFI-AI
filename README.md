@@ -4,6 +4,22 @@ TARFI AI is a web-based personal AI assistant with a chat interface and a Python
 
 This repository contains the frontend, backend, and the configuration needed to run the project on your own computer.
 
+---
+
+## Project Preview
+
+Here is a glimpse of TARFI AI's frontend interface.
+
+### 1. TARFI AI — Homepage
+
+![TARFI AI Homepage](ss/1.png)
+
+### 2. TARFI AI — Interface Preview
+
+![TARFI AI Interface](ss/2.png)
+
+---
+
 ## Features
 
 - Chat interface for sending prompts to TARFI AI
