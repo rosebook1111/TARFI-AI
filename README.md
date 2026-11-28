@@ -1,4 +1,4 @@
-# TARFI AI — Your Personal Assistant
+# TARFI AI — My Personal Assistant
 
 TARFI AI is a web-based personal AI assistant with a chat interface and a Python **FastAPI** backend. It uses **Google Gemini** to generate responses.
 
